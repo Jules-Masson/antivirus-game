@@ -1,5 +1,0 @@
-Notre jeux est jouable avec le clique souris. Nous avons trois level de différent niveaux (1 facile -> 3 difficile ). 
-
-il faut cliquer sur une case de la piece pour la sélectionner (un carré blanc apparait sur la case). Les cases blanches sont les bosses sur le plateau initiale. Il y a aussi des cases blanches sur les cases utilisé pour le déplacement qui sont les pièces points.
-
-changement après la soutenance : mise en place de niveaux prédéfini trouvé dans les règles du jeux.
