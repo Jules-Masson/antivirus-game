@@ -35,8 +35,11 @@ Le moteur graphique et la logique métier sont strictement séparés afin de gar
 * **CMake 4.1.2** ou supérieur
 
 ### Étapes
-1. Cloner le dépôt :
-   ```bash
-   git clone [https://github.com/Jules-Masson/antivirus-game.git](https://github.com/Jules-Masson/antivirus-game.git)
-   ```
-* **Thibault Pinard - Jules Masson**
+1. Cloner le dépôt : `git clone [https://github.com/Jules-Masson/antivirus-game.git](https://github.com/Jules-Masson/antivirus-game.git)`
+
+---
+
+## Auteurs & Crédits
+
+* **Développement du jeu :** Thibault Pinard & Jules Masson — Étudiants ingénieurs à l'ESIEA
+* **Moteur 2D & Template SDL3 :** Arnaud Bannier & Nicolas Bodin (sous licence MIT — voir `LICENSE.md`)
