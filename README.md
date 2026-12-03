@@ -1,10 +1,10 @@
-# 🦠 Anti-Virus Game — Jeu de réflexion en C & SDL3
+# Anti-Virus Game — Jeu de réflexion en C & SDL3
 
 Adaptation numérique en langage **C** du célèbre jeu de logique **Anti-Virus**, développée en binôme à l'**ESIEA** sur la base d'un moteur 2D **SDL3**.
 
 ---
 
-## 🎮 Présentation et règles du jeu
+## Présentation et règles du jeu
 
 Le jeu se déroule sur un plateau de **7×7 cases**. L'objectif est de faire sortir la pièce **Virus** (rouge, d'index `0`) par la sortie située tout en haut à gauche du plateau aux coordonnées `(0, 0)`.
 
@@ -15,7 +15,7 @@ Le jeu se déroule sur un plateau de **7×7 cases**. L'objectif est de faire sor
 
 ---
 
-## 🏗️ Architecture technique (Notre contribution)
+## Architecture technique (Notre contribution)
 
 Le moteur graphique et la logique métier sont strictement séparés afin de garantir un code modulaire et maintenable :
 
@@ -28,7 +28,7 @@ Le moteur graphique et la logique métier sont strictement séparés afin de gar
 
 ---
 
-## 🛠️ Compilation et exécution
+## Compilation et exécution
 
 ### Prérequis
 * **Visual Studio 2026** (ou version récente avec support CMake)
