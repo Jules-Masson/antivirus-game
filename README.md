@@ -1,49 +1,42 @@
-# SDL3 Template
+# Anti-Virus Game — Jeu de réflexion en C & SDL3
 
-[![MIT License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+Adaptation numérique en langage **C** du célèbre jeu de logique **Anti-Virus**, développée en binôme à l'**ESIEA** sur la base d'un moteur 2D **SDL3**[cite: 15, 16, 17].
 
-A small SDL3-based 2D engine and demo application.  
-This repository provides a reusable game engine (`engine/`) and a sample application (`application/`) demonstrating UI, sprite sheets, input handling, scenes, and resource management.
+---
 
-## Features
+## Présentation et règles du jeu
 
-- Minimal 2D engine in C using SDL3, SDL3_image, SDL3_ttf and cJSON.
-- UI system with buttons, lists, labels, layouts and anchor-based positioning.
-- Sprite sheet support, including 9-slice scaling and pixel-art rendering.
-- Demo application showcasing scenes, runtime settings and UI composition.
-- Clean project layout suitable as a template for new SDL3 projects.
-- Built-in asset obfuscation system:
-  * Source assets are placed in `assets_dev/`.
-  * The build system can automatically generate obfuscated copies.
-  * Obfuscated assets are written to `assets/` and can be loaded normally via the `AssetManager`.
+Le jeu se déroule sur un plateau de **7×7 cases**[cite: 15]. L'objectif est de faire sortir la pièce **Virus** (rouge, d'index `0`) par la sortie située tout en haut à gauche du plateau aux coordonnées `(0, 0)`[cite: 15, 16].
 
-## Recommended Build Setup
+* **Déplacements en diagonale uniquement :** Toutes les pièces mobiles glissent d'une case en diagonale (`|dx| = 1` et `|dy| = 1`)[cite: 16].
+* **Contrôles à la souris :** Cliquez sur une case d'une pièce pour la sélectionner (un marqueur blanc apparaît sur la pièce active), puis cliquez sur une case adjacente en diagonale pour la déplacer.
+* **Obstacles fixes :** Les cases blanches (`POINT1`, `POINT2`) représentent les bosses fixes du plateau initial et ne peuvent pas être déplacées[cite: 15, 16, 17].
+* **3 niveaux de difficulté croissante :** Du niveau 1 (Facile) au niveau 3 (Difficile), inspirés des défis officiels du jeu[cite: 16, 17].
 
-The recommended way to build the project is:
+---
 
-- Visual Studio 2026 (or newer)
-- CMake version 4.1.2 or higher
+## Architecture technique (Notre contribution)
 
-### Steps
+Le moteur graphique et la logique métier sont strictement séparés afin de garantir un code modulaire et maintenable :
 
-1. Clone the repository
-2. Open the folder in Visual Studio 2026. Visual Studio automatically detects CMake projects.
-3. Build and run the project from the IDE.
+* **Logique métier (`application/src/game/core/game_core.c` & `.h`) :**
+  * Modélisation du plateau via une matrice 7×7 (`GameCore`) et gestion dynamique des pièces (`VIRUS`, `DIAG`, `TRIANGLE`, `VERTICAL`, `HORIZONTAL`, `ANGLE`, `GUN1`, `GUN2`, `POINT`)[cite: 15, 16].
+  * Création procédurale des formes avec système de rotation matricielle à 90° autour d'un pivot (`appliquer_rotation`)[cite: 16].
+  * Détection des collisions, vérification des limites de la grille (`GameCore_canMovePiece`), déplacements diagonaux (`GameCore_movePiece`) et détection de la condition de victoire en `(0,0)` (`GameCore_victory`)[cite: 16].
+* **Gestion des scènes & rendu (`scene.c`, `game_graphics.c`, `game_config.c`) :**
+  * Boucle principale de jeu, transitions de scènes avec fondu (`SCENE_STATE_FADING_IN` / `OUT`), gestion des entrées souris et affichage des états de sélection[cite: 12, 13, 17].
 
-## Project layout
+---
 
-- `engine/` � static library with engine core: renderer, asset manager, UI components, utilities.
-- `application/` � demo application (main, scenes, UI pages, asset registration).
-- `third_party/` � optional local copies of SDL3 and cJSON used by MSVC builds.
-- `assets_dev/` � images, sprite sheets and data used by the demo.
+## Compilation et exécution
 
-## Third-party libraries used
+### Prérequis
+* **Visual Studio 2026** (ou version récente avec support CMake)
+* **CMake 4.1.2** ou supérieur
 
-- [SDL3](https://github.com/libsdl-org/SDL)
-- [SDL3_image](https://github.com/libsdl-org/SDL_image)
-- [SDL3_ttf](https://github.com/libsdl-org/SDL_ttf)
-- [cJSON](https://github.com/DaveGamble/cJSON)
-
-## License
-
-This project is provided under the MIT License. See `LICENSE.md`.
+### Étapes
+1. Cloner le dépôt :
+   ```bash
+   git clone [https://github.com/Jules-Masson/antivirus-game.git](https://github.com/Jules-Masson/antivirus-game.git)
+   ```
+* **Thibault Pinard - Jules Masson **
