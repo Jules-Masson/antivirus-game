@@ -35,8 +35,10 @@ Le moteur graphique et la logique métier sont strictement séparés afin de gar
 * **CMake 4.1.2** ou supérieur
 
 ### Étapes
-1. Cloner le dépôt : `git clone [https://github.com/Jules-Masson/antivirus-game.git](https://github.com/Jules-Masson/antivirus-game.git)`
-
+1. Cloner le dépôt :
+      ```bash
+   git clone [https://github.com/Jules-Masson/antivirus-game.git](https://github.com/Jules-Masson/antivirus-game.git)
+    ```
 ---
 
 ## Auteurs & Crédits
