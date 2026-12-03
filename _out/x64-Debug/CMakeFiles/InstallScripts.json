@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/jules/Downloads/MASSON_PINARD/sdl3-template-master/_out/x64-Debug/cmake_install.cmake",
+		"C:/Users/jules/Downloads/MASSON_PINARD/sdl3-template-master/_out/x64-Debug/engine/cmake_install.cmake",
+		"C:/Users/jules/Downloads/MASSON_PINARD/sdl3-template-master/_out/x64-Debug/application/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

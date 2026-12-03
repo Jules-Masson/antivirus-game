@@ -1,0 +1,8 @@
+C:/Users/jules/Downloads/MASSON_PINARD/sdl3-template-master/_out/x64-Debug/CMakeFiles/edit_cache.dir
+C:/Users/jules/Downloads/MASSON_PINARD/sdl3-template-master/_out/x64-Debug/CMakeFiles/rebuild_cache.dir
+C:/Users/jules/Downloads/MASSON_PINARD/sdl3-template-master/_out/x64-Debug/engine/CMakeFiles/engine.dir
+C:/Users/jules/Downloads/MASSON_PINARD/sdl3-template-master/_out/x64-Debug/engine/CMakeFiles/edit_cache.dir
+C:/Users/jules/Downloads/MASSON_PINARD/sdl3-template-master/_out/x64-Debug/engine/CMakeFiles/rebuild_cache.dir
+C:/Users/jules/Downloads/MASSON_PINARD/sdl3-template-master/_out/x64-Debug/application/CMakeFiles/application.dir
+C:/Users/jules/Downloads/MASSON_PINARD/sdl3-template-master/_out/x64-Debug/application/CMakeFiles/edit_cache.dir
+C:/Users/jules/Downloads/MASSON_PINARD/sdl3-template-master/_out/x64-Debug/application/CMakeFiles/rebuild_cache.dir
